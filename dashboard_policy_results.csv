@@ -1,0 +1,5 @@
+Fuel,Baseline COGS ($),Strategy COGS ($),Savings on Sold Gallons ($),Savings (%),End Inventory (gal),Params
+Regular (UNL87),185768.05828616003,183802.00049958657,1966.0577865734522,1.0583400637933706,4461.91,"{'window_days': 30, 'low_q': 0.3, 'max_coverage_days': 14, 'service_days': 3, 'target_fill_pct': 0.8, 'end_lockout_days': 5, 'start_inv_days': 3}"
+Premium (PRE92),61903.242486949996,60899.59545222631,1003.6470347236827,1.6213157734593056,4138.080000000001,"{'window_days': 30, 'low_q': 0.3, 'max_coverage_days': 30, 'service_days': 3, 'target_fill_pct': 0.8, 'end_lockout_days': 5, 'start_inv_days': 3}"
+Diesel (DSL),16284.846940340001,16457.484565500003,-172.63762516000133,-1.0601120525876857,221.89499999999958,"{'window_days': 30, 'low_q': 0.3, 'max_coverage_days': 45, 'service_days': 3, 'target_fill_pct': 0.8, 'end_lockout_days': 5, 'start_inv_days': 3}"
+TOTAL,263956.14771345,261159.0805173129,2797.0671961371336,1.0596711690055505,8821.885000000002,
